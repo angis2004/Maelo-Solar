@@ -1,0 +1,86 @@
+<div class="containerBodyTable">
+    <table cellpadding="0" cellspacing="0" border="0">
+     <tbody>
+      
+      <tr class="trBodyTable" >
+  
+        <!-- ZONA -->
+        <td class="containerInputMatriz-td-zona">
+          <table class="headerZona">
+            <tr>
+              <td>
+                <mat-select class="cuadro-zona" formControlName="ZonaId">
+                  <mat-option class="resaltado-list">
+                  
+                  </mat-option>
+                </mat-select>
+              </td>
+            </tr>
+          </table>
+        </td>
+   <!-- MAQUINA -->
+   <td class="containerInputMatriz-td-maquina">
+    <table class="headerMaquinas">
+      <tr>
+        <td>
+          <mat-select class="cuadro-maquina" formControlName="Maquina">
+            <mat-option >
+            
+            </mat-option>
+          </mat-select>
+        </td>
+      </tr>
+    </table>
+  </td>
+   <!-- HORA -->
+ 
+        <td class="container-td-hora-i" >
+          <input type="time" class="headerHora" formControlName="HoraInicio" />
+        </td>
+   <!-- HORA -->
+        
+       <td class="container-td-hora-f">
+          <input type="time" class="headerHora" formControlName="HoraFin" />
+       </td>
+    
+   <!-- EVENTO -->
+        <td class="containerInputMatriz-td-evento">
+          <mat-select class=".containerInputMatriz-td-evento[_ngcontent-urd-c85] {
+            width: 110px;
+            background: red;
+        }" placeholder="selecciona" multiple formControlName="ListaEventos">
+              <mat-select-trigger class="cuadro-texto2" >
+              </mat-select-trigger>
+              <mat-option class="resaltado-list"  >
+             
+              </mat-option>
+          </mat-select>
+        </td>
+     <!-- OBSERVACION -->
+        <td class="containerInputMatriz-td-observacion">
+          <input type="text" class="inputMatrizObservacion" formControlName="Observacion" />
+        </td>
+   <!-- ACCIONES -->
+       
+          <td class="containerInputMatriz-td-acciones ">
+          <div class="inputMatriz-button">
+            <button class="btn btn-guardar" >
+              <div class="text-icon-btn">
+                GUARDAR
+                <!-- <mat-icon svgIcon="save_solid" ></mat-icon> -->
+              </div>
+            </button>
+            <button  class="btn btn-guardar" >
+              <div class="text-icon-btn">
+                ACTUALIZAR
+              
+              </div>
+            </button>
+           
+            <!--<button (click)="prueba()"> prueba</button>-->
+          </div>
+        </td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
