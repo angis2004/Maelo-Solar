@@ -1,117 +1,15 @@
 
-<article >
-    <section>
-      <h3 class="section-title space">
-        <span>Seguimiento de Invitado</span>
-      </h3>
-      <div class="section-content">
-        <div class="section-content-header gap-10-px">
-          <!--=========  ITEMS FILTER  =========-->
-          <div class="item-input active" >
-            <label for="fechaConsulta">FECHA</label>
-            <input type="date" id="fechaConsulta" formControlName="fechaConsulta"/>
-          </div>
-          <button class="center"
-                  >
-            CONSULTAR
-        
-            <ng-template #iconSearch>
-          
-            </ng-template>
-          </button>
-                </div>
-          </div>
+<div class="tabla">
+  <!-- Cabecera de la tabla -->
+  <div class="tabla-cabecera">
+    <div class="tabla-celda-zona">Zonas</div>
+    <div class="tabla-celda-maquina">Maquina</div>
+    <div class="tabla-celda-hora-inicio">Hora Inicio</div>
+    <div class="tabla-celda-hora-final">Hora Final</div>
+    <div class="tabla-celda tabla-celda-evento">Eventos</div>
+    <div class="tabla-celda-observacion">Observacion</div>
+    <div class="tabla-celda-acciones">Acciones</div>
+  </div>
 
-          <button   class="btn-consultar">
-            CONSULTAR
-        
-          </button>
-
-          <button class="btn btn-anadir">AÑADIR NUEVOS REGISTRO</button>
-  
-  <!--<button class="btn btn-crear" *ngIf="!clienteAnonimoId">CREAR NUEVO CLIENTE</button>-->
-      
-        <!--=========  TAB TABLE  =========-->
-        
-        <div class="containerMatriz">
-       
-          <div class="containerHeaderTable">
-            <table cellpadding="0" cellspacing="0" border="0">
-                <thead>
-                    <tr class="trHeaderTable">
-                      <th class="headerZonas">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Zonas</span>
-                        </div>
-                      </th>
-                      <th class="headerMaquinas">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Máquina</span>
-                        </div>
-                      </th>
-                      <th class="headerHoraInicio">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Hora Inicio</span>
-                        </div>
-                      </th>
-                      <th class="headerHoraFinal">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Hora Final</span>
-                        </div>
-                      </th>
-                      <th class="headerEventos">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Evento(s)</span>
-                        </div>
-                      </th>
-                      <th class="headerObservacion"> 
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Observación</span>
-                        </div>
-                      </th>
-                      <th class="headerAcciones">
-                        <div class="headerBox">
-                            <span class="textHeaderZonas">Acciones</span>
-                    </div>
-                  </th>
-                 
-                </tr>
-              </thead>
-            </table>
-          </div>
-          <!-- <div class="containerBodyTable">
-            <table cellpadding="0" cellspacing="0" border="0">
-              <tbody>
-                <ng-container >
-              
-                  <tr class="trBodyTable" >
-                    <td class="containerInputMatriz">
-                      <input type="text" class="inputMatriz" />
-                    </td>
-                    <td class="containerInputMatriz">
-                      <input type="time" class="inputMatriz"  />
-                    </td>
-                    <td class="containerInputMatriz">
-                      <input type="time" class="inputMatriz" />
-                    </td>
-                    <td class="containerInputMatriz">
-                      <input type="text" class="inputMatriz" />
-                    </td>
-                    <td class="containerInputMatriz">
-                      <div class="inputMatriz-button">
-                        <button > GUARDAR</button>
-                        <button >EDITAR</button>
-                        <button >ELIMINAR</button>
-                      </div>
-                    </td>
-                  </tr>
-                </ng-container>
-              </tbody>
-            </table>
-          </div> -->
-      
-          <app-row-file-report></app-row-file-report>
-        </div>
-    </section>
-  </article>
-  
+  <app-row-file-report></app-row-file-report>
+</div>

@@ -1,86 +1,57 @@
-<div class="containerBodyTable">
-    <table cellpadding="0" cellspacing="0" border="0">
-     <tbody>
-      
-      <tr class="trBodyTable" >
-  
-        <!-- ZONA -->
-        <td class="containerInputMatriz-td-zona">
-          <table class="headerZona">
-            <tr>
-              <td>
-                <mat-select class="cuadro-zona" formControlName="ZonaId">
-                  <mat-option class="resaltado-list">
-                  
-                  </mat-option>
-                </mat-select>
-              </td>
-            </tr>
-          </table>
-        </td>
-   <!-- MAQUINA -->
-   <td class="containerInputMatriz-td-maquina">
-    <table class="headerMaquinas">
-      <tr>
-        <td>
-          <mat-select class="cuadro-maquina" formControlName="Maquina">
-            <mat-option >
-            
-            </mat-option>
-          </mat-select>
-        </td>
-      </tr>
-    </table>
-  </td>
-   <!-- HORA -->
- 
-        <td class="container-td-hora-i" >
-          <input type="time" class="headerHora" formControlName="HoraInicio" />
-        </td>
-   <!-- HORA -->
-        
-       <td class="container-td-hora-f">
-          <input type="time" class="headerHora" formControlName="HoraFin" />
-       </td>
+<!-- hijo.component.html -->
+<div class="tabla-cuerpo">
+  <div class="tabla-fila">
+    <!-- Zona -->
+    <div class="tabla-celda tabla-celda-zona">
+      <mat-select  class="cuadro-zona" formControlName="ZonaId">
+        <mat-option class="resaltado-list">
+        </mat-option >
+      </mat-select>
+    </div>
     
-   <!-- EVENTO -->
-        <td class="containerInputMatriz-td-evento">
-          <mat-select class=".containerInputMatriz-td-evento[_ngcontent-urd-c85] {
-            width: 110px;
-            background: red;
-        }" placeholder="selecciona" multiple formControlName="ListaEventos">
-              <mat-select-trigger class="cuadro-texto2" >
-              </mat-select-trigger>
-              <mat-option class="resaltado-list"  >
-             
-              </mat-option>
-          </mat-select>
-        </td>
-     <!-- OBSERVACION -->
-        <td class="containerInputMatriz-td-observacion">
-          <input type="text" class="inputMatrizObservacion" formControlName="Observacion" />
-        </td>
-   <!-- ACCIONES -->
-       
-          <td class="containerInputMatriz-td-acciones ">
-          <div class="inputMatriz-button">
-            <button class="btn btn-guardar" >
-              <div class="text-icon-btn">
-                GUARDAR
-                <!-- <mat-icon svgIcon="save_solid" ></mat-icon> -->
-              </div>
-            </button>
-            <button  class="btn btn-guardar" >
-              <div class="text-icon-btn">
-                ACTUALIZAR
-              
-              </div>
-            </button>
-           
-            <!--<button (click)="prueba()"> prueba</button>-->
-          </div>
-        </td>
-      </tr>
-      </tbody>
-    </table>
+    <!-- Máquina -->
+    <div class="tabla-celda-maquina">
+      <mat-select  class="cuadro-maquina" formControlName="Maquina">
+        <mat-option class="resaltado-list" >
+        </mat-option >
+      </mat-select>
+    </div>
+    
+    <!-- Hora de Inicio -->
+    <div class="tabla-celda-hora-inicio">
+      <input type="time" class="cuadro-hora" formControlName="HoraInicio" />
+    </div>
+    
+    <!-- Hora Final -->
+    <div class="tabla-celda-hora-final">
+      <input type="time" class="cuadro-hora" formControlName="HoraFinal" />
+    </div>
+    
+    <!-- Evento -->
+    <div class="tabla-celda-evento">
+      <td class="containerInputMatriz-td-evento">
+        <mat-select class="cuadro-evento" placeholder="selecciona" multiple formControlName="ListaEventos">
+            <mat-select-trigger class="cuadro-texto2" >
+          
+            </mat-select-trigger>
+            <mat-option class="resaltado-list"  >
+
+            </mat-option>
+        </mat-select>
+      </td>
+    </div>
+    
+    <!-- Observación -->
+    <div class="tabla-celda-observacion">
+      <input type="text" class="cuadro-observacion" placeholder="Observaciones" />
+    </div>
+    
+    <!-- Acciones -->
+    <div class="tabla-celda-acciones">
+      <div class="buttons-container">
+      <button class="buttons">Actualizar</button>
+      <button class="buttons">Eliminar</button>
+    </div>
+    </div>
   </div>
+</div>
