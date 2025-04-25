@@ -1,0 +1,966 @@
+@font-face {
+  font-family: 'Eurostile';
+  src: url('./FONT/Eurostile-BoldExtendedTwo.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./FONT/poppins/Poppins-Regular.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Poppins-Regular.ttf */
+p{
+  font-family: 'Poppins', sans-serif;
+}
+
+body ,h4{
+    margin: 0;
+    font-family: 'Eurostile', sans-serif;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+header{
+    width: 100%;
+    position: fixed;
+    
+}
+
+  /* navegacion stiky  */
+  
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    /* gap: 4px; /* Espacio fijo entre los elementos */
+    align-items: center;
+    padding: 30px 350px;
+    background: linear-gradient(to bottom, #303B55, #102040);
+    color: white;
+    position: relative;
+    width: auto;
+    top: 0;
+    z-index: 999;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo img {
+    height: 80px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    position: relative;
+  }
+  
+  .nav-links li {
+    position: relative;
+  }
+  
+  .nav-links a,
+  .dropbtn {
+    color: white;
+    text-decoration: none;
+    position: relative;
+  }
+  
+  .nav-links a::after,
+  .dropbtn::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #00d1ff;
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links a:hover::after,
+  .dropbtn:hover::after {
+    width: 100%;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #102040;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    top: 30px;
+  }
+  
+  .dropdown-content a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .phone {
+    color: #B3EFFF;
+    font-weight: bold;
+  }
+  
+  /* otra */
+
+
+  .powering-section {
+    background-image: url('img/0425.gif');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 50px;
+    text-align: center;
+    color:#ffff;
+    height: 1500.67px;
+    /* Para centrar el contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+ 
+
+
+  
+  .powering-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .powering-text h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: 'Eurostile', sans-serif;
+  }
+  
+  .powering-text p {
+    font-size: 14px;
+    margin-bottom: 30px;
+   
+  
+  }
+  
+  .Button-ngro{
+    background-color: #80C7D9;
+    color: #000000;
+    font-family: 'Eurostile', sans-serif;
+    font-weight: bold;
+    padding: 20px 45px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+  }
+  
+  .Button-ngro:hover {
+    background-color: #365486; /* Cambio de color al pasar el cursor */
+    color: #ffffff;
+  }
+  
+  /* cuerpo */
+  
+
+  .about-us {
+    background-color: #ffff;
+    padding: 150px 40px 300px 40px; /* arriba - derecha - abajo - izquierda */
+    font-family: 'Eurostile BoldExtendedTwo', sans-serif;
+  }
+  
+  /* Contenedor envolvente para centrar el contenido */
+  .about-container-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+  }
+  
+  /* Contenedor principal */
+  .about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    
+  }
+  
+  /* Estilo de las imágenes */
+  .about-images {
+   
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .img-large {
+    width: 100%;
+    max-width: 400px;
+    /* border-radius: 10px; */
+    height: 500px;
+   
+  }
+
+  .img-completa{
+    width: 100%;
+    position: none;
+  }
+
+
+
+  .img-small {
+    position: absolute;
+    top: 15%;
+    left: 45%;
+    width: 250px;
+    border: 20px solid #ffff;
+    height: 250px;
+     /* border-radius: 10px; */
+    /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); */
+}
+   
+
+  
+  /* Estilo de los textos */
+  .about-content {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .about-content h4 {
+    color: #365486;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  
+  .about-content h2 {
+    color: #000;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-family: 'Eurostile', sans-serif;
+  }
+  
+  .about-content p {
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  /* Estilo del botón */
+
+    /* otra seccion 2*/
+
+    .features-container {
+      background-color: #0d1736; /* color fondo oscuro del resto */
+      padding: 60px 0;
+      display: flex;
+      justify-content: center;
+
+}
+    .features {
+      background: linear-gradient(to right, #3A5A8A, #7DC2D5);
+      max-width: 1200px;
+      width: 90%;
+      display: flex;
+      justify-content: space-around;
+      gap: 40px;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: -150px; /* sube hacia 'about-us' */
+      margin-bottom: -40px; /* baja hacia 'services-section' */
+      /* z-index: 2;
+      position: relative; */
+    }
+    
+    .feature-item {
+      flex: 1;
+      max-width: 300px;
+    }
+    
+    .feature-icon {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 20px;
+    }
+    
+    .features h3 {
+      color: #FFFFFF;
+      font-family: 'Eurostile', sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    
+      .feature-item {
+        max-width: 100%;
+        margin-bottom: 30px;
+      }
+    }
+    
+
+
+
+
+  /* otra seccion 3*/
+/* SERVICES SECTION */
+
+
+.services-section{
+background-color: #0E1938 ;
+padding: 80px 0;
+}
+
+/* Contenedor centrado y limitado a 1200px */
+.section-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  /* Título */
+  .services-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 40px;
+  }
+  
+  /* Contenido horizontal */
+  .content-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 100px;
+  }
+  
+  /* Texto */
+  .text-content {
+    flex: 1;
+    max-width: 50%;
+  }
+  
+  .text-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: white;
+  }
+  
+  .text-content p {
+    font-size: 1rem;
+    color: #dddddd;
+    margin-bottom: 20px;
+  }
+  
+  /* Imagen */
+  .image-content {
+    flex: 1;
+    max-width: 50%;
+  }
+  
+  .image-content img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  /* Botón */
+
+  
+  .btn:hover {
+    background-color: #007b8f;
+  }
+  
+  /* Invertir dirección para sección 2 recordar no se spare esas 2 clases */
+  .section-two .content-container {
+    flex-direction: row-reverse;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .content-container {
+      flex-direction: column;
+      padding: 20px;
+    }
+  
+    .text-content,
+    .image-content {
+      max-width: 100%;
+    }
+  
+    .btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  
+  
+  
+
+  /* cuarta seccion  */
+
+  .locations-section {
+    background-color: #395789;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .locations-container {
+    display: flex;
+    max-width: 1200px;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .locations-text {
+    flex: 1;
+    color: white;
+  }
+  
+  .locations-text h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .locations-text h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .locations-text p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+  }
+  
+  .locations-image {
+    flex: 1;
+  
+  }
+  
+  .locations-image img {
+    max-width: 100%;
+    height: auto;
+    /* border-radius: 8px; */
+    
+  }
+  
+
+  /* eccion 6 */
+
+  .benefits-section {
+    background-color: #000000;
+    color: white;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .benefits-container {
+    display: flex;
+    max-width: 1200px;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .benefits-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 92%;
+  }
+  
+  .panel-top,
+  .panel-bottom {
+    width: 100%;
+    /* border-radius: 10px; */
+  }
+  
+  .benefits-text {
+    flex: 1;
+  }
+  
+  .benefits-text h4 {
+    color: #80c7d9;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .benefits-text h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .benefits-text p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+  }
+  
+
+
+  /* seccion */
+
+  .benefits-black {
+    background-color: #000000;
+    color: white;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .benefits-black-container {
+    display: flex;
+    max-width: 1200px;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .benefits-black-text {
+    flex: 1;
+  }
+  
+  .benefits-black-text h4 {
+    color: #80c7d9;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .benefits-black-text h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .benefits-black-text p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+  }
+  
+  .benefits-black-image {
+    flex: 1;
+  }
+  
+  .benefits-black-image img {
+    width: 100%;
+    /* border-radius: 10px; */
+  }
+  
+  .quote-btn {
+    background-color: #80c7d9;
+    color: black;
+    padding: 20px 10px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .quote-btn:hover {
+    background-color: #365486;
+    color: white;
+  }
+  
+    /* seccion */
+    .roofing-section {
+        background: url('img/casa-degradado.png') no-repeat center center/cover;
+        color: white;
+        padding: 60px 20px;
+        /* position: relative; */
+      }
+      
+      .roofing-overlay {
+        max-width: 1200px;
+        margin: 0 auto;
+       /* background-color: rgba(0, 0, 0, 0.7); /*  opacar un poco el fondo */
+        padding: 40px;
+        border-radius: 16px;
+      }
+      
+      .roofing-section h4 {
+        font-size: 1.2rem;
+        color: #80c7d9;
+      }
+      
+      .roofing-section h2 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: 10px 0 20px;
+      }
+      
+      .roofing-subtext {
+        font-size: 1rem;
+        margin-bottom: 20px;
+      }
+      
+      .roofing-checks {
+        list-style: none;
+        padding: 0;
+        color: #80c7d9;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      
+      .roofing-checks li {
+        margin: 6px 0;
+      }
+      
+      .roofing-description {
+        font-size: 1rem;
+        margin-bottom: 40px;
+        color: #fff;
+      }
+      
+      .roofing-icons-grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 20px;
+        text-align: center;
+      }
+      
+      .icon-column img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 10px;
+      }
+      
+      .icon-column p {
+        font-size: 0.9rem;
+        color: white;
+      }
+      
+      /* SECCION */
+      .solar-section {
+        background: url('img/fondo-opacidad.png') no-repeat center center/cover; /* Imagen de fondo */
+        color: white;
+        padding: 60px 20px;
+        /* position: relative; */
+
+    }
+    
+
+    .solar-overlay {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px;
+        border-radius: 16px;
+        text-align: center;
+    }
+    
+    .solar-text {
+        /* position: relative; */
+        /* z-index: 3; */
+    }
+    
+    .solar-section h2 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: 10px 0 20px;
+    }
+    
+    .solar-text p {
+        font-size: 1rem;
+        color: black;
+        margin-bottom: 20px;
+    }
+    
+    .Button-blanco{
+      background-color: #0C1836;
+      color: #ffff;
+      font-family: 'Eurostile', sans-serif;
+      font-weight: bold;
+      padding: 20px 30px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+    }
+    
+    .Button-blanco:hover {
+      background-color: #1d3b4f; /* Cambio de color al pasar el cursor */
+
+    }
+
+    /* seciuon */
+
+    .projects-section {
+        /* background: url('img/fondo.webp') no-repeat center center/cover;
+        fondo-opacidad.png */
+        background: url('img/fondo-opacidad.png') no-repeat center center/cover;
+        padding: 60px 20px;
+    }
+    
+    /* .projects-section::before {
+        content: '';
+        position: none !important;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background-color: rgba(133, 194, 208, 0.80);
+        z-index: 1;
+    } */
+    
+    .projects-overlay {
+        /* position: relative; */
+        z-index: 2;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    .projects-overlay h2 {
+        color: white;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+    }
+    
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    
+    .project-item img {
+        width: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+        height: 220px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+    }
+    
+    .project-item img:hover {
+        transform: scale(1.03);
+    }
+    
+
+    /* carrusel  */
+
+    .brands-section {
+        padding: 60px 20px;
+        text-align: center;
+        background-color: #f5f5f5;
+      }
+      
+      .brands-container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .partners-subtitle {
+        font-size: 1.1rem;
+        color: #365486;
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+      
+      .brands-title {
+        font-size: 2.2rem;
+        color: #000000;
+        margin-bottom: 40px;
+        font-weight: bold;
+      }
+      
+      .carousel-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+      }
+      
+      .carousel-container img {
+        flex: 1 0 calc(16.66% - 20px); /* 6 por fila */
+        max-width: calc(16.66% - 20px);
+        height: auto;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+      }
+      
+      .carousel-container img:hover {
+        transform: scale(1.05);
+      }
+      
+      .brands-separator {
+        border: none;
+        height: 2px;
+        background-color: #365486;
+        width: 80%;
+        margin: 40px auto 0;
+      }
+      
+
+
+
+      /* footer */
+.footer-section {
+    background-image: url('img/fondo-footer.png'); /* Asegúrate de colocar el path correcto */
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    color: white;
+  }
+  
+  /* Overlay para oscurecer ligeramente el fondo */
+  .footer-overlay {
+
+    padding: 50px 0;
+  }
+  
+  /* Contenedor principal de todo el pie de página */
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  /* Estilo del texto */
+.footer-text {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centra el contenido */
+    gap: 20px; /* Espacio entre el texto y el botón */
+    flex-wrap: wrap; /* Permite que se acomode si el espacio es pequeño */
+  }
+  
+ 
+  .footer-text span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 30px;
+  }
+
+ 
+  
+  /* Separador entre texto y columnas */
+ /* Separador en el pie de página */
+.footer-separator {
+    width: 80%; 
+    height: 1px; 
+    background-color: #ffffff; 
+    border: none; 
+    margin: 20px auto;
+  }
+  .horizontal-line{
+    width: 1px;
+    height: 500px;
+    background-color: #ffffff;
+  }
+
+
+
+  
+  /* Contenedor de las 3 columnas */
+  .footer-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+  
+  /* Estilos de las columnas */
+  .footer-column {
+    flex: 1;
+  }
+  
+  .footer-column .title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #80C7D9;
+  }
+  
+  .column-links, .column-legal, .column-contact {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .column-links li, .column-legal li, .column-contact li {
+    margin: 10px 0;
+  }
+  
+  .column-links a, .column-legal a, .column-contact a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+  }
+  
+  .column-links a:hover, .column-legal a:hover, .column-contact a:hover {
+    color: #80C7D9;
+  }
+  
+  /* Estilo para la sección de copyright */
+  .copyright {
+    margin-top: 20px;
+  }
+  
+  .copyright p {
+    font-size: 0.9rem;
+    color: #dcdcdc;
+    text-align: center;
+  }
+  @media (max-width: 768px) {
+    .footer-links {
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .footer-column {
+      margin-bottom: 20px;
+    }
+
+    .footer-column .title {
+      font-size: 1.2rem;
+    }
+
+    .learn-more-btn {
+      width: 100%;
+      text-align: center;
+      padding: 12px 24px; /* Añadí un poco de padding para hacer que el botón sea cómodo */
+    }
+}
+
+
